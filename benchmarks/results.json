@@ -1,0 +1,79 @@
+{
+  "tasks": 10,
+  "pass_at_1_pct": 70.0,
+  "pass_at_3_pct": 100.0,
+  "avg_retries": 0.3,
+  "avg_latency_ms": 28.16,
+  "details": [
+    {
+      "task_id": "HE-01",
+      "passed_first_try": true,
+      "passed_with_retry": true,
+      "attempts": 1,
+      "latency_ms": 20.96
+    },
+    {
+      "task_id": "HE-02",
+      "passed_first_try": false,
+      "passed_with_retry": true,
+      "attempts": 2,
+      "latency_ms": 48.87
+    },
+    {
+      "task_id": "HE-03",
+      "passed_first_try": true,
+      "passed_with_retry": true,
+      "attempts": 1,
+      "latency_ms": 19.18
+    },
+    {
+      "task_id": "HE-04",
+      "passed_first_try": true,
+      "passed_with_retry": true,
+      "attempts": 1,
+      "latency_ms": 18.95
+    },
+    {
+      "task_id": "HE-05",
+      "passed_first_try": false,
+      "passed_with_retry": true,
+      "attempts": 2,
+      "latency_ms": 48.13
+    },
+    {
+      "task_id": "HE-06",
+      "passed_first_try": true,
+      "passed_with_retry": true,
+      "attempts": 1,
+      "latency_ms": 19.39
+    },
+    {
+      "task_id": "HE-07",
+      "passed_first_try": true,
+      "passed_with_retry": true,
+      "attempts": 1,
+      "latency_ms": 19.3
+    },
+    {
+      "task_id": "HE-08",
+      "passed_first_try": false,
+      "passed_with_retry": true,
+      "attempts": 2,
+      "latency_ms": 48.92
+    },
+    {
+      "task_id": "HE-09",
+      "passed_first_try": true,
+      "passed_with_retry": true,
+      "attempts": 1,
+      "latency_ms": 18.58
+    },
+    {
+      "task_id": "HE-10",
+      "passed_first_try": true,
+      "passed_with_retry": true,
+      "attempts": 1,
+      "latency_ms": 19.27
+    }
+  ]
+}
