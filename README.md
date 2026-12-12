@@ -82,3 +82,15 @@ Evaluated locally on **10** algorithmic/data-processing tasks (`src/workflow.py`
 ---
 
 Crafted by **Satyam Kumar** ([@Satyamjha108](https://github.com/Satyamjha108)) · Released under the MIT License.
+
+---
+
+## Visual Architecture & Reproducible Benchmarks
+
+![Architecture Diagram](assets/architecture.svg)
+
+![Benchmark Output](assets/demo_output.svg)
+
+```bash
+python scripts/benchmark.py   # regenerates benchmarks/results.json
+```

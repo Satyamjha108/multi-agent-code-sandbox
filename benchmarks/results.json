@@ -3,77 +3,78 @@
   "pass_at_1_pct": 70.0,
   "pass_at_3_pct": 100.0,
   "avg_retries": 0.3,
-  "avg_latency_ms": 28.16,
+  "avg_latency_ms": 28.72,
   "details": [
     {
       "task_id": "HE-01",
       "passed_first_try": true,
       "passed_with_retry": true,
       "attempts": 1,
-      "latency_ms": 20.96
+      "latency_ms": 23.45
     },
     {
       "task_id": "HE-02",
       "passed_first_try": false,
       "passed_with_retry": true,
       "attempts": 2,
-      "latency_ms": 48.87
+      "latency_ms": 48.69
     },
     {
       "task_id": "HE-03",
       "passed_first_try": true,
       "passed_with_retry": true,
       "attempts": 1,
-      "latency_ms": 19.18
+      "latency_ms": 20.61
     },
     {
       "task_id": "HE-04",
       "passed_first_try": true,
       "passed_with_retry": true,
       "attempts": 1,
-      "latency_ms": 18.95
+      "latency_ms": 19.79
     },
     {
       "task_id": "HE-05",
       "passed_first_try": false,
       "passed_with_retry": true,
       "attempts": 2,
-      "latency_ms": 48.13
+      "latency_ms": 47.67
     },
     {
       "task_id": "HE-06",
       "passed_first_try": true,
       "passed_with_retry": true,
       "attempts": 1,
-      "latency_ms": 19.39
+      "latency_ms": 19.68
     },
     {
       "task_id": "HE-07",
       "passed_first_try": true,
       "passed_with_retry": true,
       "attempts": 1,
-      "latency_ms": 19.3
+      "latency_ms": 19.68
     },
     {
       "task_id": "HE-08",
       "passed_first_try": false,
       "passed_with_retry": true,
       "attempts": 2,
-      "latency_ms": 48.92
+      "latency_ms": 48.46
     },
     {
       "task_id": "HE-09",
       "passed_first_try": true,
       "passed_with_retry": true,
       "attempts": 1,
-      "latency_ms": 18.58
+      "latency_ms": 19.62
     },
     {
       "task_id": "HE-10",
       "passed_first_try": true,
       "passed_with_retry": true,
       "attempts": 1,
-      "latency_ms": 19.27
+      "latency_ms": 19.59
     }
-  ]
+  ],
+  "peak_memory_mb": 0.719
 }
